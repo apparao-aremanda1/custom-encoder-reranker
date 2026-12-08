@@ -1,0 +1,17 @@
+seed: 42
+base_model: "BAAI/bge-reranker-base"
+max_length: 256
+negatives_per_positive: 4
+val_size: 0.2
+max_queries: 1500          # Fast T4 run (~10-15 min); set null for full FiQA train split
+
+batch_size: 32
+epochs: 2
+learning_rate: 2.0e-5
+weight_decay: 0.01
+pos_weight: 4.0
+max_grad_norm: 1.0
+warmup_ratio: 0.1
+
+data_dir: "data"
+artifact_dir: "artifacts"
