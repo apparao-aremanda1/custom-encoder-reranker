@@ -51,6 +51,7 @@ def export_and_benchmark(config_path: str) -> None:
             "logits": {0: "batch_size"},
         },
         opset_version=17,
+        dynamo=False,
     )
 
     print("Applying dynamic INT8 quantization...")
